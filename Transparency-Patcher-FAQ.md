@@ -24,4 +24,4 @@ If the popup doesn't say that the patching was successful, something went wrong.
 ## Frequently Asked Questions (and answers)
 Q: Omg it's not working!!1!
 
-A: Read the actual instructions. If you triple-checked you did **every single step correctly**, contact me on Discord, mentioning your OS and BetterDiscord
+A: Read the actual instructions. If you triple-checked you did **every single step correctly**, then you either still did something wrong or electron is being buggy. You can try restarting your pc or reinstalling Discord and BetterDiscord if you're desperate.
